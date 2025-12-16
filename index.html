@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Expense Optimizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>Student Expense Optimizer</h1>
+
+<div class="card">
+    <h3>Select Month</h3>
+    <input type="month" id="monthPicker">
+</div>
+
+<div class="card">
+    <h3>Monthly Allowance</h3>
+    <div class="form-grid">
+        <input type="number" id="allowanceInput" placeholder="Allowance (₹)">
+        <button onclick="setAllowance()">Save</button>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Add Expense</h3>
+    <div class="form-grid">
+        <input type="number" id="amount" placeholder="Amount (₹)">
+        <select id="category">
+            <option>Mess</option>
+            <option>Travel</option>
+            <option>Books</option>
+            <option>Snacks</option>
+            <option>Other</option>
+        </select>
+        <input type="date" id="date">
+        <textarea id="notes" placeholder="Notes (optional)"></textarea>
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Overview</h3>
+    <div class="stats">
+        <div class="stat">Allowance <span id="allowance">0</span></div>
+        <div class="stat">Spent <span id="spent">0</span></div>
+        <div class="stat">Remaining <span id="remaining">0</span></div>
+        <div class="stat">Daily Budget <span id="dailyBudget">0</span></div>
+        <div class="stat">Forecast <span id="forecast"></span></div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Category Summary</h3>
+    <div class="category-list" id="categorySummary"></div>
+</div>
+
+<div class="card">
+    <h3>Expense History</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody id="expenseTable"></tbody>
+    </table>
+</div>
+
+</div>
+
+<script src="index.js">
+</script>
+
+</body>
+</html>
